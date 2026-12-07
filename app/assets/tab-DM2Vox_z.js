@@ -1,0 +1,1 @@
+var e=e=>t(e?.religion??null),t=e=>e===`secular`?`modules:verse.tabSecular`:`modules:verse.tab`;export{e as n,t};

@@ -170,6 +170,14 @@ footer{padding:3.25rem 0 4.5rem}
 .result ul{margin:.3rem 0 0;padding-left:1.2rem}
 .result li{margin:.35rem 0}
 .others{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:.97rem}
+.sections{max-width:var(--maxw);margin:0 auto;padding:.7rem 1.5rem 0}
+.sections ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.sections a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .9rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);
+  color:var(--ink-soft);text-decoration:none;font-size:.92rem;line-height:1.3}
+.sections a[aria-current]{background:var(--accent-ink);border-color:var(--accent-ink);color:var(--surface);font-weight:700}
+.sections a:hover{color:var(--accent-ink)}
+.sections a[aria-current]:hover{color:var(--surface)}
+.sections a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 
 .tc-head{display:flex;gap:1.2rem;align-items:flex-start}
 .tc-head img{flex:none;width:9rem;height:auto;border-radius:.5rem;border:1px solid var(--line);background:#fff}
@@ -200,6 +208,7 @@ footer{padding:3.25rem 0 4.5rem}
   <a href="../../../zh/tarot/strength/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
   <a href="../../../ja/tarot/strength/" hreflang="ja" lang="ja">日本語</a>
 </nav>
+<nav class="sections" aria-label="Páginas de lecturas"><ul><li><a href="../../today/">Hoy</a></li><li><a href="../../week/">Esta semana</a></li><li><a href="../../month/">Este mes</a></li><li><a href="../../newyear/">Año nuevo</a></li><li><a href="../../tarot/" aria-current="page">Cartas del tarot</a></li><li><a href="../../character/">Personajes BaZi</a></li></ul></nav>
 
 <header class="today-head">
   <div class="wrap">

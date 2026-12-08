@@ -1,1 +1,0 @@
-import{i as e}from"./art-DFv22zN_.js";import{g as t}from"./ui-Db4LeOG9.js";function n({svg:n,size:r,label:i,className:a=``}){return t(`img`,{src:e(n),width:r,height:r,alt:i??``,"aria-hidden":!i||void 0,className:`shrink-0 ${a}`,draggable:!1})}export{n as t};

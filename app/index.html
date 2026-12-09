@@ -2,7 +2,7 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <script>(function(){var F={"en":["assets/common-BXEspx-i.js","assets/modules-EkLUaTFN.js","assets/profile-CZQWwBH1.js","assets/saju-Co9fmExy.js"],"zh-Hans":["assets/common-BymvsR32.js","assets/modules-NaSvsspt.js","assets/profile-BG2ZNe7n.js","assets/saju-C7oiGf0A.js"],"ko":["assets/common-CAPAaE4H.js","assets/modules-DWRrrowb.js","assets/profile-LgYy4ysd.js","assets/saju-DslOF5p7.js"],"es":["assets/common-Dka9Y205.js","assets/modules-BYQz6BLf.js","assets/profile-DOJWFvXp.js","assets/saju-C2pgTV26.js"],"ja":["assets/common-DsDLpI8Q.js","assets/modules-DrwjvYzG.js","assets/profile-BYG6BeoE.js","assets/saju-DbrG_dl3.js"]},l;try{l=JSON.parse(localStorage.getItem('dd:settings')||'{}').locale}catch(e){}
+    <script>(function(){var F={"zh-Hans":["assets/common-BPdsNeA7.js","assets/modules-NaSvsspt.js","assets/profile-BG2ZNe7n.js","assets/saju-C7oiGf0A.js"],"es":["assets/common-CVxq6uNf.js","assets/modules-BYQz6BLf.js","assets/profile-DOJWFvXp.js","assets/saju-C2pgTV26.js"],"ko":["assets/common-D3Q8oYGE.js","assets/modules-DWRrrowb.js","assets/profile-LgYy4ysd.js","assets/saju-DslOF5p7.js"],"ja":["assets/common-DDvgTs1L.js","assets/modules-DrwjvYzG.js","assets/profile-BYG6BeoE.js","assets/saju-DbrG_dl3.js"],"en":["assets/common-SSGzcnAS.js","assets/modules-EkLUaTFN.js","assets/profile-CZQWwBH1.js","assets/saju-Co9fmExy.js"]},l;try{l=JSON.parse(localStorage.getItem('dd:settings')||'{}').locale}catch(e){}
 if(!F[l]){l='en';var L=navigator.languages||[navigator.language||''];for(var i=0;i<L.length;i++){var x=(L[i]||'').toLowerCase(),p=['ko','ja','es','zh','en'].filter(function(k){return x.indexOf(k)===0})[0];if(p){l=p==='zh'?'zh-Hans':p;break}}}
 (F[l]||[]).forEach(function(f){var k=document.createElement('link');k.rel='modulepreload';k.href=f;document.head.appendChild(k)})})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -14,6 +14,13 @@ if(!F[l]){l='en';var L=navigator.languages||[navigator.language||''];for(var i=0
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Daily Destiny" />
     <title>Daily Destiny</title>
+    <!-- 화면 색(v0.50.4): 앱을 그리기 전에 고른 색을 붙여 깜빡이지 않게(src/core/theme.ts와 같은 규칙) -->
+    <script>
+      try {
+        var th = JSON.parse(localStorage.getItem('dd:settings') || '{}').theme;
+        if (th === 'light' || th === 'dark') document.documentElement.classList.add('theme-' + th);
+      } catch (e) {}
+    </script>
     <!-- 공유 미리보기(v0.43.4). 그림은 scripts/app_og.cjs로 만든 public/og.png, 카카오톡은 절대 주소만 읽어서 배포 주소로 둔다 -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Daily Destiny" />
@@ -24,28 +31,28 @@ if(!F[l]){l='en';var L=navigator.languages||[navigator.language||''];for(var i=0
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="ko_KR" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="./assets/index-CWC8yqSz.js"></script>
+    <script type="module" crossorigin src="./assets/index-WJJqbEa7.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BWaJ3C7D.js">
     <link rel="modulepreload" crossorigin href="./assets/compat-f_Y9_Q-X.js">
     <link rel="modulepreload" crossorigin href="./assets/ui-C2uHwj6A.js">
     <link rel="modulepreload" crossorigin href="./assets/date-C_fNlvHA.js">
     <link rel="modulepreload" crossorigin href="./assets/preload-helper-CRzLMJPS.js">
     <link rel="modulepreload" crossorigin href="./assets/engine-tSBYDIxO.js">
-    <link rel="modulepreload" crossorigin href="./assets/storage-IlahPstp.js">
-    <link rel="modulepreload" crossorigin href="./assets/i18n-CQDJUugv.js">
+    <link rel="modulepreload" crossorigin href="./assets/storage-D7K_WETW.js">
+    <link rel="modulepreload" crossorigin href="./assets/i18n-YCroNgXt.js">
     <link rel="modulepreload" crossorigin href="./assets/features-BQOJGtxT.js">
-    <link rel="modulepreload" crossorigin href="./assets/content-DsHX1SOx.js">
+    <link rel="modulepreload" crossorigin href="./assets/content-DnoFbYd7.js">
     <link rel="modulepreload" crossorigin href="./assets/lazy-DLxkVgXi.js">
     <link rel="modulepreload" crossorigin href="./assets/seed-DREr7mxu.js">
-    <link rel="modulepreload" crossorigin href="./assets/engine-SrziJLUs.js">
-    <link rel="modulepreload" crossorigin href="./assets/useAstro-CCYGqgYE.js">
+    <link rel="modulepreload" crossorigin href="./assets/engine-xdPl9r7c.js">
+    <link rel="modulepreload" crossorigin href="./assets/useAstro-xtJIgP1Z.js">
     <link rel="modulepreload" crossorigin href="./assets/useChart-Cke06LSC.js">
-    <link rel="modulepreload" crossorigin href="./assets/daily-oiS_iAHj.js">
-    <link rel="modulepreload" crossorigin href="./assets/useDay-BAYgFzl8.js">
+    <link rel="modulepreload" crossorigin href="./assets/daily-C58cfyx3.js">
+    <link rel="modulepreload" crossorigin href="./assets/useDay-Czcla7JK.js">
     <link rel="modulepreload" crossorigin href="./assets/tab-DM2Vox_z.js">
-    <link rel="modulepreload" crossorigin href="./assets/modules-Vhg_7nIk.js">
+    <link rel="modulepreload" crossorigin href="./assets/modules-CsunieDU.js">
     <link rel="modulepreload" crossorigin href="./assets/variants-CqGBiVNp.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DEYIVxZI.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CVcIkp8V.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <div id="root"></div>

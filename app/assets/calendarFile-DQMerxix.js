@@ -1,0 +1,1 @@
+import{n as e}from"./schedule-DCv619LL.js";var t=`08:00`;function n(t,n,r){if(!t.length)return;let i=e(t,n.replace(/[^a-z0-9]/gi,``),new Date),a=URL.createObjectURL(new Blob([i],{type:`text/calendar`})),o=document.createElement(`a`);o.href=a,o.download=r,o.click(),setTimeout(()=>URL.revokeObjectURL(a),1e3)}export{n,t};

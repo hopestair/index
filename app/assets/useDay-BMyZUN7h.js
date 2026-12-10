@@ -1,0 +1,1 @@
+import{h as e,i as t}from"./compat-f_Y9_Q-X.js";import{i as n}from"./daily-DNsAohdC.js";t();function r(t,r){return e(()=>{try{return n(t,r)}catch{return null}},[t,r])}export{r as t};

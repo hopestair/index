@@ -50,7 +50,7 @@ self.addEventListener('periodicsync', (event) => {
 
 // 알림을 누르면 열려 있는 앱 창으로 가고, 없으면 오늘의 구절 화면을 연다
 self.addEventListener('notificationclick', (event) => {
-  if (event.notification.tag !== 'dd-reminder' && event.notification.tag !== 'dd-fortune') return;
+  if (event.notification.tag !== 'dd-reminder' && event.notification.tag !== 'dd-fortune' && event.notification.tag !== 'dd-question') return;
   event.notification.close();
   const url = new URL((event.notification.data && event.notification.data.url) || './', self.registration.scope).href;
   event.waitUntil(

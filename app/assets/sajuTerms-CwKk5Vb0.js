@@ -1,0 +1,1 @@
+import{o as e}from"./router-B42jBqCi.js";function t(){let{t}=e();return{group:e=>t(`sajuEasy.with`,{term:t(`saju:groups.${e}`),easy:t(`sajuEasy.${e}`)}),god:e=>t(`sajuEasy.with`,{term:t(`saju:tenGod.${e}`),easy:t(`sajuEasy.gods.${e}`)})}}export{t};

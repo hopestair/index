@@ -1,1 +1,0 @@
-import{a as e,g as t}from"./compat-VRQ8PZZc.js";import{i as n}from"./daily-BMlne2x4.js";e();function r(e,r){return t(()=>{try{return n(e,r)}catch{return null}},[e,r])}export{r as t};

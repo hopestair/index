@@ -1,0 +1,1 @@
+import{a as e,g as t}from"./compat-VRQ8PZZc.js";import{t as n}from"./content-DElBnQjk.js";import{i as r}from"./engine-DHcg3c2I.js";e();var i={id:`astro`,content:n(`astro`)};function a(e,n){return t(()=>{try{return r(e,n)}catch{return null}},[e,n])}export{a as n,i as t};

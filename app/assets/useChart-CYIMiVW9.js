@@ -1,0 +1,1 @@
+import{a as e,g as t}from"./compat-VRQ8PZZc.js";import{n}from"./engine-BddHYbDk.js";e();function r(e){try{return n(e)}catch{return null}}function i(e){return t(()=>r(e),[e])}export{i as n,r as t};

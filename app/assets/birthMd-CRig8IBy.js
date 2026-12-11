@@ -1,0 +1,1 @@
+import{a as e}from"./calendar-DNnmr48j.js";function t(t){try{return e(t.birth).slice(5).replace(`-`,``)}catch{return}}export{t as toSolarBirthMd};

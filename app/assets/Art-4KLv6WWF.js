@@ -1,1 +1,0 @@
-import{i as e}from"./art-DFv22zN_.js";import{a as t}from"./router-B0mGq8KU.js";function n({svg:n,size:r,label:i,className:a=``}){return t(`img`,{src:e(n),width:r,height:r,alt:i??``,"aria-hidden":!i||void 0,className:`shrink-0 ${a}`,draggable:!1})}export{n as t};

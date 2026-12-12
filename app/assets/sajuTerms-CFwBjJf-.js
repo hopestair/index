@@ -1,0 +1,1 @@
+import{t as e}from"./useTranslation-0yP2Nv1p.js";function t(){let{t}=e();return{group:e=>t(`sajuEasy.with`,{term:t(`saju:groups.${e}`),easy:t(`sajuEasy.${e}`)}),god:e=>t(`saju:tenGodWith`,{term:t(`saju:tenGod.${e}`),easy:t(`saju:tenGodEasy.${e}`)})}}export{t};

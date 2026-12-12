@@ -1,1 +1,0 @@
-import{t as e}from"./sky-B7G_tZTb.js";import{t}from"./index-CIg9WUkF.js";import{t as n}from"./pairs-z6fcRxIO.js";var r=[`sign`,`animal`,`mbti`],i=[`strength`,`relation`,`work`],a=r=>r===`sign`?e:r===`animal`?t:n,o=(e,t,n)=>`tr-${e}-${t}-${n}`,s=(e,t)=>[`core`,...i,`do`].map(n=>o(e,t,n)),c=e=>a(e).flatMap(t=>s(e,t));export{a,o as i,i as n,c as r,r as t};

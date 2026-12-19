@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>공부계단 · 하루 한 계단씩 오르는 공부</title>
+    <meta name="description" content="큰 목표를 작은 계단으로 나누고, 오늘 오를 한 계단과 오늘 복습할 카드만 보여 주는 무료 공부 웹앱. 회원 가입 없이 이 기기에만 저장해요." />
+    <meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#15171A" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script>
+      // 저장해 둔 테마를 그리기 전에 적용해 깜빡임을 막는다
+      try {
+        var th = localStorage.getItem('studystair-theme');
+        if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th);
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/index/app2/assets/index-BOJPc-9l.js"></script>
+    <link rel="stylesheet" crossorigin href="/index/app2/assets/index-ceb7HocK.css">
+  <link rel="manifest" href="/index/app2/manifest.webmanifest"></head>
+  <body>
+    <div id="app"></div>
+    <noscript>공부계단은 자바스크립트를 켜야 쓸 수 있어요.</noscript>
+  </body>
+</html>

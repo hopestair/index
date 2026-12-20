@@ -15,10 +15,14 @@
       try {
         var th = localStorage.getItem('studystair-theme');
         if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th);
+        // 글자 크기·고대비(v0.10.0)
+        var v = (localStorage.getItem('studystair-view') || '').split(',');
+        if (v[0] === 'l' || v[0] === 'xl') document.documentElement.setAttribute('data-text', v[0]);
+        if (v[1] === '1') document.documentElement.setAttribute('data-contrast', 'on');
       } catch (e) {}
     </script>
-    <script type="module" crossorigin src="/index/app2/assets/index-CSfoO_L_.js"></script>
-    <link rel="stylesheet" crossorigin href="/index/app2/assets/index-gBSowi-k.css">
+    <script type="module" crossorigin src="/index/app2/assets/index-BKAUjRCu.js"></script>
+    <link rel="stylesheet" crossorigin href="/index/app2/assets/index-BvbQvvCw.css">
   <link rel="manifest" href="/index/app2/manifest.webmanifest"></head>
   <body>
     <div id="app"></div>

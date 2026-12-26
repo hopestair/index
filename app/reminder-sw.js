@@ -41,6 +41,10 @@ async function ddReminderShowDue() {
       icon: 'pwa-192.png',
       data: { url: item.url || './#/m/verse' },
     });
+    // 앱 아이콘 숫자(v0.61.50): 켜 둔 사람만, 아침 운세 알림을 띄울 때 그날 할 일 수(되는 기기만)
+    if (plan.badge && typeof item.badge === 'number' && self.navigator && 'setAppBadge' in self.navigator) {
+      await (item.badge > 0 ? self.navigator.setAppBadge(item.badge) : self.navigator.clearAppBadge()).catch(() => undefined);
+    }
   }
 }
 

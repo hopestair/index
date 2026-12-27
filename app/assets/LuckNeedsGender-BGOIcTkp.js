@@ -1,0 +1,1 @@
+import{t as e}from"./useTranslation-0yP2Nv1p.js";import{l as t,r as n}from"./storage-aXigkZLe.js";import{a as r,i}from"./ui-CXFP_5r_.js";import{a}from"./router-B0TVV_MX.js";function o(){let{t:o}=e(),s=n(t())?.id;return a(`div`,{className:`space-y-2`,children:[a(r,{children:o(`saju:luckNeedsGender`)}),s&&a(i,{to:`/profile/${s}`,children:o(`profile:editTitle`)})]})}export{o as t};

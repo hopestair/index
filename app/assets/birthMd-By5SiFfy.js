@@ -1,0 +1,1 @@
+import{wi as e}from"./index-DbncgCc9.js";function t(t){try{return e(t.birth).slice(5).replace(`-`,``)}catch{return}}export{t as toSolarBirthMd};

@@ -1,1 +1,0 @@
-import{Ti as e}from"./index-BZ43oAsH.js";function t(t){try{return e(t.birth).slice(5).replace(`-`,``)}catch{return}}export{t as toSolarBirthMd};

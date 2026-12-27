@@ -1,0 +1,1 @@
+import{Di as e}from"./index-D211mUnU.js";function t(t){try{return e(t.birth).slice(5).replace(`-`,``)}catch{return}}export{t as toSolarBirthMd};

@@ -1,1 +1,0 @@
-import{i as e,n as t}from"./vendor-C1w6BRiQ.js";import{Xr as n,br as r,ti as i,xr as a}from"./index-CFsOX8wD.js";function o(){let{t:o}=e(),s=n(i())?.id;return t(`div`,{className:`space-y-2`,children:[t(a,{children:o(`saju:luckNeedsGender`)}),s&&t(r,{to:`/profile/${s}`,children:o(`profile:editTitle`)})]})}export{o as t};

@@ -1,0 +1,1 @@
+import{Mr as e,Xn as t,qr as n}from"./index-B1gq79yP.js";var r={id:`saju`,content:n(`saju`)},i=new Map(t.map(e=>[e.id,e.status])),a=(t,n=e.draftContent)=>i.get(t)===`confirmed`||n&&i.has(t);function o(e,t){return!e||!t||!a(t)?null:e(`saju`,t)}export{o as n,r as t};

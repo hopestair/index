@@ -32,7 +32,7 @@
 <script>
 (function () {
   var code = location.hash.slice(1), go = document.getElementById('go');
-  if (/^[\w-]{1,300}$/.test(code)) go.href += '/' + code;
+  if (/^[\w-]{1,5000}$/.test(code)) go.href = '../../../app/#/mind/' + code;
   location.replace(go.href);
 })();
 </script>

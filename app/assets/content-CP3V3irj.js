@@ -1,1 +1,0 @@
-import{$n as e,Fr as t,Xr as n}from"./index-D211mUnU.js";var r={id:`saju`,content:n(`saju`)},i=new Map(e.map(e=>[e.id,e.status])),a=(e,n=t.draftContent)=>i.get(e)===`confirmed`||n&&i.has(e);function o(e,t){return!e||!t||!a(t)?null:e(`saju`,t)}export{o as n,r as t};

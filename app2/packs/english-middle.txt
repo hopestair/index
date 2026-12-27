@@ -1,0 +1,435 @@
+b480e3a62a
+# 시제 | 중 | 1
+- 현재시제 :: 늘 하는 일, 사실, 정해진 일정을 나타낸다. 예: She walks to school every day.
+- 현재진행형 :: am/is/are + 동사-ing. 지금 하고 있는 일을 나타낸다. 예: He is reading now.
+- 과거시제 :: 과거의 한때에 끝난 일. yesterday, last week, in 2020 같은 말과 함께 쓴다.
+- 현재완료 :: have/has + 과거분사. 과거의 일이 지금과 이어질 때 쓴다(경험, 계속, 완료, 결과). 예: I have lived here for ten years.
+- for와 since :: for 뒤에는 기간(for two years), since 뒤에는 시작한 때(since 2020)가 온다.
+? She ______ to school every day.
+= goes | go | going | gone
+! 늘 하는 일이라 현재시제를 쓰고, 주어가 3인칭 단수라 goes예요.
+? I ______ him yesterday.
+= met | have met | meet | have been meeting
+! yesterday처럼 끝난 과거의 때가 있으면 과거시제를 써요. 현재완료는 쓸 수 없어요.
+? We have lived in Seoul ______ 2015.
+= since | for | during | from
+! 2015년은 시작한 때이므로 since를 써요.
+? Be quiet! The baby ______.
+= is sleeping | sleeps | slept | has slept
+! 지금 하고 있는 일이므로 현재진행형이에요.
+? 다음 중 바른 문장은?
+= Have you ever been to Jeju? | Have you ever be to Jeju? | Did you ever been to Jeju? | Has you ever been to Jeju?
+! 경험을 묻는 현재완료는 Have + 주어 + ever + 과거분사예요.
+?? A: How long ______ English? B: For five years, and I still study it.
+= have you studied | do you study | are you studying | had you study
+! 과거에 시작해 지금까지 이어지는 일을 물으므로 현재완료예요. 대답의 for five years와 still이 실마리예요.
+?? When I got home, my sister ______ TV.
+= was watching | is watching | has watched | watches
+! 과거의 한때에 하고 있던 일은 과거진행형으로 나타내요.
+?? A: Where is Minho? B: He ______ to the library. He will be back soon.
+= has gone | has been | goes | going
+! has gone to는 「가고 지금 여기 없다」, has been to는 「다녀온 적이 있다」예요. 곧 돌아온다고 했으니 지금은 없어요.
+?? Hurry up! The train ______ at 7 a.m. tomorrow.
+= leaves | left | has left | was leaving
+! 기차 시간표처럼 정해진 일정은 미래의 일이라도 현재시제로 쓸 수 있어요.
+?? I will call you when I ______ home.
+= get | will get | got | had got
+! 때를 나타내는 when절에서는 미래의 일도 현재시제로 써요. will은 주절에만 와요.
+??? 다음 중 시제를 잘못 쓴 문장은?
+= She has finished it two hours ago. | She finished it two hours ago. | She has just finished it. | She has already finished it.
+! ago는 끝난 과거의 때를 나타내므로 현재완료와 함께 쓰지 않아요. finished로 써야 해요.
+??? The movie ______ when we arrived, so we missed the first ten minutes.
+= had already started | has already started | already starts | will already start
+! 우리가 도착한 과거보다 영화가 먼저 시작했어요. 과거보다 더 앞선 일은 과거완료(had + 과거분사)로 나타내요.
+??? He has been to Canada.의 뜻으로 알맞은 것은?
+= 캐나다에 다녀온 적이 있다. | 캐나다에 가서 지금 여기 없다. | 캐나다로 가고 있는 중이다. | 캐나다에 갈 예정이다.
+! have been to는 경험을 나타내요. 가서 돌아오지 않았다면 has gone to를 써요.
+??? It ______ since this morning, and it is still raining.
+= has been raining | is raining | was raining | rained
+! 과거에 시작해 지금도 계속되는 동작은 현재완료진행형(have/has been + -ing)으로 나타내요.
+??? I ______ my phone last week, and I ______ it yet. 두 빈칸에 차례로 알맞은 것은?
+= lost, haven't found | have lost, didn't find | have lost, haven't found | lost, don't find
+! last week는 끝난 과거라 lost, 지금까지 찾지 못했다는 yet은 현재완료와 어울려 haven't found예요.
+* I lost my key.와 I have lost my key.의 뜻이 어떻게 다른지 설명하세요.
+= I lost my key.는 과거에 열쇠를 잃어버렸다는 사실만 말하며 지금 찾았는지는 알 수 없다. I have lost my key.는 현재완료로, 과거에 잃어버린 결과가 지금까지 이어져 지금도 열쇠가 없다는 뜻이다.
+~ 과거, 현재완료, 결과/이어, 지금
+# 문장의 형식 | 중 | 8
+- 감각동사 + 형용사 :: look, sound, smell, taste, feel 뒤에는 부사가 아니라 형용사가 온다. 예: It smells good.
+- 수여동사 :: give, send, show, buy처럼 「누구에게 무엇을」 두 목적어를 갖는 동사. 예: He gave me a book.
+- 4형식을 3형식으로 :: 「동사 + 물건 + 전치사 + 사람」으로 바꾼다. give, send, show는 to, buy, make는 for, ask는 of
+- 목적격 보어 :: 목적어가 어떠한지 채워 주는 말. 예: The news made me happy.
+- 사역동사와 지각동사 :: make, have, let 뒤의 목적격 보어는 동사원형. see, hear, feel은 동사원형이나 -ing. want, ask, tell은 to부정사
+? This soup smells ______.
+= good | well | goodly | nicely
+! 감각동사 smell 뒤에는 상태를 나타내는 형용사가 와요. 우리말로 「좋게」라고 옮겨도 부사를 쓰지 않아요.
+? She gave ______.
+= me a present | a present me | to me a present | a present for to me
+! give는 「사람 + 물건」 차례로 두 목적어를 써요. 물건을 먼저 쓰면 a present to me가 돼요.
+? The movie made us ______.
+= sad | sadly | sadness | to sad
+! 목적어 us의 상태를 나타내는 목적격 보어 자리라 형용사를 써요.
+? My mom bought a bike ______ me.
+= for | to | of | at
+! buy는 물건을 앞에 쓸 때 사람 앞에 for를 써요.
+? Let me ______ you.
+= help | to help | helping | helped
+! let은 사역동사라 목적어 뒤에 동사원형을 써요.
+?? He looks ______ today. Maybe he slept well.
+= happy | happily | happiness | like happy
+! look은 「~해 보이다」의 뜻일 때 형용사와 써요. like 뒤에는 명사가 와야 해요.
+?? 다음 중 She showed me her album.과 뜻이 같은 문장은?
+= She showed her album to me. | She showed her album for me. | She showed to me her album of. | She showed me to her album.
+! show를 3형식으로 바꿀 때는 to를 써요.
+?? My parents want me ______ more vegetables.
+= to eat | eat | eating | ate
+! want는 「want + 목적어 + to부정사」로 써요.
+?? I heard someone ______ my name on the street.
+= call | to call | called to | calls
+! hear는 지각동사라 목적어 뒤에 동사원형이나 -ing를 써요.
+?? 다음 중 빈칸에 to가 들어가는 것은?
+= I sent a letter ______ him. | I made a cake ______ him. | I bought a cap ______ him. | I cooked dinner ______ him.
+! send는 to를 써요. make, buy, cook은 「그를 위해」 해 주는 일이라 for를 써요.
+??? 다음 중 문장의 짜임이 The teacher called him a genius.와 같은 것은?
+= We named our dog Coco. | We gave our dog a ball. | We found him a chair. | We told him the news.
+! him = a genius처럼 목적어와 뒤의 말이 같은 관계(5형식)예요. our dog = Coco도 같아요. 나머지는 「~에게 ~을」이에요.
+??? 다음 중 바르지 않은 문장은?
+= He made me to clean the room. | He told me to clean the room. | He had me clean the room. | He asked me to clean the room.
+! make는 사역동사라 me clean으로 써야 해요. tell과 ask는 to부정사를 써요.
+??? I had my hair ______ yesterday. (미용실에서 머리를 잘랐다는 뜻)
+= cut | to cut | cutting | cuts
+! 머리는 「잘리는」 것이라 과거분사를 써요. cut은 과거분사도 cut이에요.
+??? She kept the door ______ because it was hot.
+= open | openly | opens | to open
+! 「문을 열린 채로 두다」이므로 목적격 보어로 형용사 open을 써요.
+??? I found the book ______. It took only one hour to read.
+= easy | easily | ease | to easily
+! 「그 책이 쉽다는 것을 알았다」예요. I found the book easily.는 「쉽게 찾았다」는 다른 뜻이에요. 한 시간 만에 읽었다는 말이 실마리예요.
+* He made her a cake.와 He made her happy.에서 her 뒤의 말이 하는 일이 어떻게 다른지 설명하세요.
+= He made her a cake.에서 a cake는 「케이크를」에 해당하는 직접목적어이고 her는 「그녀에게」이다. He made her happy.에서 happy는 목적어 her의 상태를 나타내는 목적격 보어로, 「그녀를 행복하게 만들었다」는 뜻이다.
+~ 직접목적어/목적어, 목적격 보어, 상태
+# 조동사 | 중 | 9
+- 조동사의 꼴 :: 조동사 뒤에는 늘 동사원형이 오고, 주어가 3인칭 단수여도 -s를 붙이지 않는다. 예: She can swim.
+- must와 have to :: 둘 다 「~해야 한다」. 하지만 must not은 「~하면 안 된다」, don't have to는 「~할 필요가 없다」
+- 추측의 세기 :: must(틀림없이 ~이다) > may, might(~일지도 모른다). can't는 「~일 리 없다」
+- should와 had better :: should는 「~하는 것이 좋다」는 조언, had better는 「~하는 편이 낫다(안 그러면 곤란하다)」는 더 센 권고
+- used to :: 「~하곤 했다, 예전에는 ~였다」. 지금은 그렇지 않다는 뜻이 들어 있다.
+? She can ______ three languages.
+= speak | speaks | speaking | to speak
+! 조동사 뒤에는 동사원형을 써요.
+? You ______ run here. It is dangerous.
+= must not | don't have to | may | can
+! 위험하니 「뛰면 안 된다」는 금지예요. don't have to는 「뛸 필요가 없다」예요.
+? 「너는 일찍 일어날 필요가 없다」를 바르게 옮긴 것은?
+= You don't have to get up early. | You must not get up early. | You can't get up early. | You should get up early.
+! 「~할 필요가 없다」는 don't have to예요. must not은 금지예요.
+? ______ I use your pen? 「펜을 써도 될까요?」
+= May | Must | Should | Do
+! 허락을 구할 때 May I ~? 또는 Can I ~?를 써요.
+? You have a fever. You ______ see a doctor.
+= should | can't | used to | don't have to
+! 열이 있으니 병원에 가 보라는 조언이에요.
+?? The lights are off and no one answers. They ______ be out.
+= must | can't | should not | had better
+! 근거를 들어 「틀림없이 ~일 것이다」라고 강하게 추측할 때 must를 써요.
+?? That ______ be Jimin. She is in Canada now.
+= can't | must | should | may
+! 캐나다에 있으니 「지민일 리가 없다」예요. 강한 부정의 추측은 can't로 나타내요.
+?? He had to ______ his homework before dinner.
+= finish | finished | finishing | finishes
+! have to의 과거 had to 뒤에도 동사원형을 써요. must는 과거형이 따로 없어 had to로 나타내요.
+?? There ______ be a cinema here, but now it is a bank.
+= used to | is used to | must | had better
+! 예전에는 있었지만 지금은 없는 상태를 나타내요.
+?? You ______ go out now. It's raining hard. 「지금 나가지 않는 편이 낫다」
+= had better not | had not better | don't had better | had better not to
+! had better의 부정은 had better not + 동사원형이에요.
+??? 다음 게시판 글을 바르게 이해한 것은?
+| Library Rules: You must be quiet. You may use laptops on the second floor. You don't have to show your student card.
+= 학생증은 보여 주지 않아도 된다. | 학생증을 보여 주면 안 된다. | 2층에서는 노트북을 쓰면 안 된다. | 노트북을 꼭 가져와야 한다.
+! don't have to는 필요 없음, may는 허락, must는 의무예요.
+??? 「그는 어제 아팠음이 틀림없다」를 바르게 옮긴 것은?
+= He must have been sick yesterday. | He must be sick yesterday. | He should have been sick yesterday. | He can't have been sick yesterday.
+! 과거의 일을 강하게 추측할 때는 must have + 과거분사를 써요.
+??? I should have studied harder.의 뜻으로 알맞은 것은?
+= 더 열심히 공부했어야 했는데 하지 않았다. | 더 열심히 공부했음이 틀림없다. | 앞으로 더 열심히 공부해야 한다. | 더 열심히 공부할 필요가 없었다.
+! should have + 과거분사는 하지 않은 일에 대한 후회를 나타내요.
+??? I am used to ______ up early, so it is not hard for me.
+= getting | get | got | gets
+! be used to -ing는 「~하는 데 익숙하다」예요. used to + 동사원형(~하곤 했다)과 헷갈리지 마세요.
+??? 다음 중 can의 쓰임이 나머지와 다른 것은?
+= Can I sit here? | Can you swim? | She can play the guitar. | Birds can fly.
+! 「앉아도 될까요?」는 허락을 구하는 말이고, 나머지는 능력을 나타내요.
+* You must not go.와 You don't have to go.의 뜻이 어떻게 다른지 상황을 들어 설명하세요.
+= You must not go.는 「가면 안 된다」는 금지로, 위험한 곳에 가지 말라고 할 때 쓴다. You don't have to go.는 「갈 필요가 없다」는 뜻으로, 가도 되고 안 가도 되는 상황에서 쓴다.
+~ 금지, 필요, 위험/안 된다
+# 접속사 | 중 | 10
+- 등위접속사 :: and(그리고), but(그러나), or(또는), so(그래서). 같은 꼴의 말끼리 잇는다.
+- 때를 나타내는 접속사 :: when(~할 때), before(~하기 전에), after(~한 뒤에), while(~하는 동안), until(~할 때까지)
+- 까닭과 조건 :: because(~ 때문에) + 문장, because of + 명사. if(만약 ~라면), unless(~하지 않으면)
+- 양보의 접속사 :: although, though는 「비록 ~이지만」. 뒤의 내용이 예상과 다를 때 쓴다.
+- 짝을 이루는 접속사 :: both A and B, either A or B(둘 중 하나), neither A nor B(둘 다 아닌), not only A but also B
+? I was tired, ______ I went to bed early.
+= so | but | or | because
+! 피곤한 것이 까닭, 일찍 잔 것이 결과이므로 so예요.
+? Wash your hands ______ you eat. Dirty hands can make you sick.
+= before | after | because | although
+! 더러운 손으로 먹으면 아플 수 있으니 먹기 「전에」 씻어요.
+? ______ it rains tomorrow, we will stay home.
+= If | Although | Because of | Or
+! 「만약 ~라면」의 조건이에요. if절에서는 미래의 일도 현재시제로 써요.
+? We stayed home ______ the heavy rain.
+= because of | because | so | although
+! 뒤에 문장이 아니라 명사구가 왔으므로 because of예요.
+? Do you want tea ______ coffee?
+= or | and | but | so
+! 둘 가운데 하나를 고르라는 물음이에요.
+?? ______ he was sick, he went to school.
+= Although | Because | If | So
+! 아픈데도 학교에 갔다는 예상 밖의 내용이라 「비록 ~이지만」이에요.
+?? You will be late ______ you hurry.
+= unless | if | because | and
+! unless는 「~하지 않으면」으로 if … not과 같아요. 서두르지 않으면 늦는다는 뜻이에요.
+?? Both Mina and her brother ______ good at math.
+= are | is | was | has
+! both A and B는 복수로 여겨요.
+?? I will wait here ______ you come back.
+= until | while | since | unless
+! 「네가 돌아올 때까지」 기다린다는 뜻이에요.
+?? She likes both singing and ______.
+= dancing | to dance | dances | danced
+! both A and B의 A와 B는 같은 꼴로 써요. singing과 맞추어 dancing이에요.
+??? Neither Tom nor his friends ______ the answer.
+= know | knows | is knowing | has known
+! neither A nor B는 동사와 가까운 B에 맞춰요. his friends가 복수라 know예요.
+??? 다음 중 while의 뜻이 나머지와 다른 것은?
+= I like tea, while my sister likes milk. | He called me while I was sleeping. | Don't talk while you are eating. | While I was in Busan, it snowed.
+! 첫 문장은 「~인 반면에」로 견주는 뜻이고, 나머지는 「~하는 동안」이에요.
+??? 다음 중 if의 뜻이 나머지와 다른 것은?
+= I wonder if he likes me. | I will go if you go. | Call me if you need help. | If it is sunny, we will swim.
+! wonder 뒤의 if는 「~인지 아닌지」예요. 나머지는 「만약 ~라면」이에요.
+??? 다음 글의 빈칸에 차례로 알맞은 것은?
+| I wanted to buy the shoes, ______ they were too expensive. ______ I didn't have enough money, I decided to wait for a sale.
+= but, Since | so, Although | and, Unless | or, Because of
+! 사고 싶었지만 비쌌다(but), 돈이 모자랐기 때문에(Since) 기다리기로 했어요. since는 「~ 때문에」로도 쓰여요.
+??? He is not only kind but also funny.와 뜻이 같은 문장은?
+= He is funny as well as kind. | He is neither kind nor funny. | He is either kind or funny. | He is kind but not funny.
+! not only A but also B는 B as well as A와 같아요.
+* because와 because of의 쓰임이 어떻게 다른지 영어 예문을 하나씩 들어 설명하세요.
+= because 뒤에는 주어와 동사가 있는 문장이 온다. 예: I was late because the bus broke down. because of 뒤에는 명사나 명사구가 온다. 예: I was late because of the traffic.
+~ 주어, 동사, 명사
+# to부정사와 동명사 | 중 | 2
+- to부정사 :: to + 동사원형. 문장에서 명사, 형용사, 부사처럼 쓴다. 예: I want to learn.
+- 동명사 :: 동사원형 + -ing. 명사처럼 주어, 목적어, 보어로 쓴다. 예: Swimming is fun.
+- 동명사만 목적어로 쓰는 동사 :: enjoy, finish, mind, avoid, give up. 예: I enjoy cooking.
+- to부정사만 목적어로 쓰는 동사 :: want, hope, decide, plan, promise. 예: I decided to go.
+- 가주어 it :: 긴 to부정사 주어를 뒤로 보내고 앞에 it을 둔다. 예: It is important to sleep well.
+? I enjoy ______ to music.
+= listening | to listen | listen | listened
+! enjoy는 목적어로 동명사를 써요.
+? She decided ______ English harder.
+= to study | studying | study | studied
+! decide는 목적어로 to부정사를 써요.
+? ______ is not easy to get up early.
+= It | That | This | What
+! 뒤의 to get up early가 진짜 주어이고 앞에는 가주어 It을 써요.
+? I went to the library ______ a book.
+= to borrow | borrow | borrowed | for borrow
+! 「빌리기 위해」라는 목적은 to부정사로 나타내요.
+? Thank you for ______ me.
+= helping | help | to help | helped
+! 전치사 뒤에 동사가 오면 동명사로 써요.
+?? He avoided ______ my question.
+= answering | to answer | answer | answered
+! avoid는 동명사를 목적어로 써요. enjoy, finish, mind도 그래요.
+?? She was happy ______ the news.
+= to hear | hear | heard | hears
+! 감정의 까닭을 to부정사로 나타내요. 「그 소식을 들어서 기뻤다」는 뜻이에요.
+?? I am looking forward to ______ you.
+= seeing | see | saw | have seen
+! look forward to의 to는 전치사라서 뒤에 동명사가 와요.
+?? It is very kind ______ you to help me.
+= of | for | to | with
+! kind, nice, foolish처럼 사람의 성품을 나타내는 말 뒤에는 of를 써요. 보통은 for를 써요.
+?? I don't know what ______ next.
+= to do | doing | do | did
+! 「의문사 + to부정사」는 「무엇을 할지」처럼 명사 구실을 해요.
+??? Don't forget ______ the door when you leave.
+= to lock | locking | lock | locked
+! forget 뒤의 to부정사는 앞으로 할 일, 동명사는 이미 한 일이에요. 나갈 때 할 일이므로 to lock이에요.
+??? I remember meeting her.의 뜻으로 알맞은 것은?
+= 그 사람을 만난 것을 기억한다. | 그 사람을 만나기로 한 것을 기억한다. | 그 사람을 만나고 싶어 한다. | 그 사람을 만난 적이 없다.
+! remember 뒤의 동명사는 이미 한 일이에요. 만나기로 한 것을 잊지 않았다면 remember to meet예요.
+??? 「그 상자는 너무 무거워서 내가 들 수 없었다.」 The box was ______ heavy for me to lift.
+= too | so | enough | such
+! 「too + 형용사 + to부정사」는 「너무 ~해서 …할 수 없다」예요. 상자가 너무 무거워 들 수 없었다는 뜻이에요.
+??? 다음 중 enough를 바르게 쓴 문장은?
+= He is old enough to drive a car. | He is enough old to drive a car. | He is old enough driving a car. | He is enough old driving a car.
+! enough는 형용사 뒤에 오고, 그 뒤에 to부정사가 와요.
+??? I saw him ______ the street.
+= cross | to cross | crosses | to crossing
+! see, hear, feel 같은 지각동사는 목적어 뒤에 동사원형이나 현재분사를 써요. crossing도 쓸 수 있어요.
+* I stopped to talk.와 I stopped talking.의 뜻이 어떻게 다른지 설명하세요.
+= I stopped to talk.에서 to talk는 목적을 나타내는 부사 역할이므로 「이야기하기 위해 (하던 일을) 멈췄다」는 뜻이다. I stopped talking.에서 talking은 stop의 목적어인 동명사이므로 「이야기하던 것을 멈췄다」는 뜻이다.
+~ 목적, 위해, 목적어, 동명사
+# 관계대명사 | 중 | 3
+- 관계대명사 :: 두 문장을 이으면서 앞의 명사(선행사)를 꾸미는 절을 이끄는 말
+- who, which, that :: 선행사가 사람이면 who, 사물이나 동물이면 which를 쓴다. that은 둘 다 쓸 수 있지만 쉼표나 전치사 바로 뒤에는 쓰지 않는다.
+- 목적격 관계대명사의 생략 :: 관계대명사가 뒤 절의 목적어이면 생략할 수 있다. 예: the book (that) I bought
+- 소유격 whose :: 「그 선행사의」라는 뜻. 예: a girl whose hair is long
+- 관계대명사 what :: 선행사가 이미 들어 있는 관계대명사. 「~하는 것」이라는 뜻이다. 예: What he said is true.
+? I have a friend ______ speaks three languages.
+= who | which | whose | what
+! 선행사 a friend가 사람이고 뒤에 동사가 오므로 주격 who예요.
+? This is the movie ______ I told you about.
+= that | who | what | whose
+! 선행사가 사물이므로 which나 that을 써요. what은 선행사와 함께 쓰지 않아요.
+? 대괄호 [ ] 부분을 생략할 수 있는 문장은?
+= The bag [that] she bought is red. | The man [who] lives here is kind. | The dog [which] is barking is mine. | A boy [whose] name is Tom came.
+! 목적격 관계대명사만 생략할 수 있어요. she bought의 목적어 자리예요.
+? ______ I need is a good sleep.
+= What | That | Which | Who
+! 선행사가 없고 「내가 필요한 것」이라는 뜻이므로 What이에요.
+? I know a boy ______ father is a pilot.
+= whose | who | that | which
+! 「그 소년의 아버지」이므로 소유격 whose예요.
+?? The people ______ live next door are friendly.
+= who | which | whose | what
+! 선행사 The people이 사람이고 뒤에 동사 live가 오므로 주격 who예요.
+?? 다음 중 관계대명사를 바르게 쓴 문장은?
+= Do you know the girl who is singing? | Do you know the girl who she is singing? | Do you know the girl which is singing? | Do you know the girl whose is singing?
+! who가 관계대명사절의 주어 구실을 하므로 she를 또 쓰지 않아요. 사람에는 which를 쓰지 않아요.
+?? The house ______ roof is red is ours.
+= whose | which | that | who
+! 「그 집의 지붕」이므로 소유격이에요. whose는 사물에도 써요.
+?? This is exactly ______ I wanted.
+= what | that | which | whose
+! 앞에 선행사가 없고 「내가 원하던 것」이라는 뜻이므로 what이에요.
+?? She is the only person ______ knows the answer.
+= that | which | what | whose
+! 선행사에 the only, the first, 최상급이 붙으면 that을 자주 써요. 사람이므로 who도 쓸 수 있어요.
+??? This is the town ______ I was born.
+= where | which | what | whose
+! 뒤 절 I was born은 빠진 말이 없는 완전한 문장이에요. 장소를 꾸미는 관계부사 where를 써요.
+??? This is the town ______ I was born in.
+= which | where | what | whose
+! 전치사 in의 목적어가 빠져 있으므로 관계대명사 which가 와요. where에는 in의 뜻이 이미 들어 있어요.
+??? 다음 중 관계대명사절이 잘못된 문장은?
+= The man who I met him was kind. | The man I met was kind. | The man whom I met was kind. | The man that I met was kind.
+! 관계대명사가 met의 목적어 구실을 하므로 him을 또 쓰면 안 돼요. 목적격 관계대명사는 생략할 수 있어요.
+??? He failed the test, ______ surprised everyone.
+= which | that | what | who
+! 앞 문장 전체를 받아 「그런데 그것이」라고 덧붙일 때는 쉼표 뒤에 which를 써요. that은 쉼표 뒤에 쓰지 않아요.
+??? The boy who is sitting there is Jun.을 바르게 줄인 문장은?
+= The boy sitting there is Jun. | The boy sits there is Jun. | The boy is sitting there is Jun. | The boy who sitting there is Jun.
+! 「주격 관계대명사 + be동사」는 함께 생략할 수 있어요. 남은 현재분사가 앞의 명사를 꾸며요.
+* 두 문장 This is the pen. I bought it yesterday.를 관계대명사로 한 문장으로 만들고, 어떻게 만들었는지 쓰세요.
+= This is the pen which I bought yesterday. 앞 문장의 the pen과 뒤 문장의 it이 같은 것을 가리키므로 it을 목적격 관계대명사 which(또는 that)로 바꾸어 the pen 뒤에 잇는다. 목적격이므로 생략할 수도 있다.
+~ which/that, 목적격, the pen, 생략
+# 수동태 | 중 | 4
+- 수동태 :: be동사 + 과거분사. 주어가 동작을 받을 때 쓴다. 예: The window was broken.
+- 행위자 표시 :: 누가 했는지는 by 뒤에 쓴다. 누구인지 모르거나 중요하지 않으면 뺀다.
+- 수동태의 시제 :: be동사의 시제로 나타낸다. 과거 was/were + 과거분사, 미래 will be + 과거분사
+- 수동태로 쓸 수 없는 동사 :: 목적어가 없는 자동사. 예: happen, appear, arrive
+- by가 아닌 전치사를 쓰는 표현 :: be interested in, be covered with, be known for, be filled with
+? The Mona Lisa ______ by Leonardo da Vinci.
+= was painted | painted | is painting | has painted
+! 그림은 그려지는 것이므로 수동태이고 과거의 일이라 was painted예요.
+? English ______ in many countries.
+= is spoken | speaks | is speaking | spoke
+! 영어는 말해지는 것이므로 is spoken이에요.
+? 다음 중 틀린 문장은?
+= The accident was happened last night. | The letter was sent yesterday. | The room is cleaned every day. | The bridge was built in 1990.
+! happen은 목적어가 없는 자동사라 수동태로 쓰지 않아요. The accident happened가 맞아요.
+? The mountain is covered ______ snow.
+= with | for | at | to
+! be covered with는 「~로 덮여 있다」는 뜻이에요.
+? 「They will hold the festival in May.」를 수동태로 바꾸면?
+= The festival will be held in May. | The festival will held in May. | The festival is held in May. | The festival will be hold in May.
+! 미래의 수동태는 will be + 과거분사예요. hold의 과거분사는 held예요.
+?? Was this photo ______ by you?
+= taken | took | taking | take
+! 수동태의 의문문은 「be동사 + 주어 + 과거분사」예요. take의 과거분사는 taken이에요.
+?? The work must ______ by tomorrow.
+= be finished | finish | finished | be finishing
+! 조동사가 있는 수동태는 「조동사 + be + 과거분사」예요. 일은 끝내지는 것이에요.
+?? My bike ______ last night.
+= was stolen | stole | is stolen | has stolen
+! 자전거는 도둑맞은 것이므로 수동태이고, last night은 과거라 was stolen이에요.
+?? I am interested ______ history.
+= in | by | at | for
+! be interested in은 「~에 관심이 있다」예요. by가 아닌 전치사를 쓰는 표현은 통째로 익혀요.
+?? People speak French in Canada.를 수동태로 바르게 바꾼 것은?
+= French is spoken in Canada. | French spoke in Canada. | French is speaking in Canada. | French are spoken in Canada.
+! 언어 이름은 단수로 다뤄 is spoken이에요. 누구인지 뚜렷하지 않은 by people은 보통 빼요.
+??? He was given a prize.를 능동태로 바르게 바꾼 것은?
+= They gave him a prize. | He gave them a prize. | They gave a prize by him. | They were given him a prize.
+! 상을 받은 사람이 주어인 수동태예요. 능동태에서는 him이 give의 간접목적어 자리로 돌아가요.
+??? The bridge ______ now, so we can't use it.
+= is being repaired | is repairing | repairs | has repaired
+! 지금 고쳐지고 있는 중이므로 진행형 수동태 「be동사 + being + 과거분사」예요.
+??? The letters ______ already ______. 두 빈칸에 차례로 알맞은 것은?
+= have, been sent | has, been sent | have, sent | have, be sent
+! 편지는 보내지는 것이고 이미 끝났으므로 현재완료 수동태 「have been + 과거분사」예요. 주어 letters가 복수예요.
+??? Cheese is made ______ milk.
+= from | by | in | to
+! 재료의 성질이 바뀌면 be made from, 나무 책상처럼 재료가 그대로 보이면 be made of를 써요.
+??? 다음 중 수동태를 잘못 쓴 문장은?
+= She is resembled by her mother. | Breakfast is served at 7. | The cake was made by Jane. | He is loved by everyone.
+! 「닮다」의 resemble은 상태를 나타내는 동사라 수동태로 쓰지 않아요. She resembles her mother.가 맞아요.
+* 능동태 Tom broke the window.를 수동태로 바꾸는 과정을 순서대로 설명하세요.
+= 목적어 the window를 주어로 보내고, 동사 broke를 be동사와 과거분사로 바꾼다. 과거시제이고 주어가 단수이므로 was broken이 된다. 원래 주어 Tom은 by 뒤에 써서 The window was broken by Tom.이 된다.
+~ 목적어, was broken, by Tom, 과거분사
+# 비교 표현 | 중 | 5
+- 비교급 :: 「더 ~한」. 짧은 말은 -er, 긴 말은 앞에 more를 붙인다. 예: taller, more important
+- 최상급 :: 「가장 ~한」. the + -est 또는 the most. 예: the tallest, the most famous
+- 원급 비교 :: as + 원래 꼴 + as는 「~만큼 …한」. 부정은 not as … as로 「~만큼 …하지 않은」
+- 비교급 강조 :: much, even, still, far, a lot을 비교급 앞에 써서 「훨씬」. very는 쓰지 않는다.
+- the 비교급, the 비교급 :: 「~할수록 더 …하다」. 예: The more you read, the more you learn.
+? This box is ______ than that one.
+= heavier | heavy | heaviest | more heavy
+! than이 있으므로 비교급이고, heavy는 y를 i로 바꾸고 -er를 붙여요.
+? He is as ______ as his brother.
+= tall | taller | tallest | the tall
+! as와 as 사이에는 원래 꼴(원급)을 써요.
+? This question is ______ easier than that one.
+= much | very | more | many
+! 비교급을 강조할 때는 much를 써요. very는 비교급 앞에 쓰지 않아요.
+? She is the ______ student in the class.
+= most diligent | more diligent | diligentest | diligent
+! 긴 형용사의 최상급은 the most를 붙여요.
+? 「The harder you work, ______ you will get.」의 빈칸은?
+= the better results | the good results | better results | the best results
+! 「the 비교급 …, the 비교급 …」 구문이에요.
+?? Jeju is ______ island in Korea.
+= the largest | larger | largest | the larger
+! 「한국에서 가장 큰」이므로 최상급이고 앞에 the를 붙여요.
+?? Health is ______ than money.
+= more important | important | most important | importanter
+! 긴 형용사의 비교급은 앞에 more를 붙여요.
+?? My score was ______ than I expected.
+= worse | bad | worst | badder
+! bad는 bad - worse - worst로 불규칙하게 바뀌어요. than이 있으므로 비교급이에요.
+?? She runs ______ than me.
+= faster | more fast | fast | fastest
+! fast는 형용사와 부사의 꼴이 같고 비교급은 faster예요.
+?? He is one of the ______ in the world.
+= richest men | richest man | richer men | rich man
+! 「one of the 최상급 + 복수 명사」는 「가장 ~한 것 가운데 하나」예요.
+??? This room is three times ______ that one.
+= as large as | larger as | as larger as | large than
+! 몇 배인지는 「배수 + as + 원급 + as」로 나타내요. three times larger than도 쓸 수 있어요.
+??? No other student in the class is taller than Mina.와 같은 뜻의 문장은?
+= Mina is the tallest student in the class. | Mina is as tall as every other student. | Mina is not taller than the other students. | The other students are as tall as Mina.
+! 「미나보다 큰 다른 학생은 없다」는 「미나가 가장 크다」와 같은 뜻으로 써요.
+??? ______ you practice, the better you will play.
+= The more | More | The most | Much
+! 「the 비교급 …, the 비교급 …」은 「~할수록 더 …하다」예요. 양쪽 모두 the가 있어야 해요.
+??? 다음 중 비교급을 강조하는 말을 잘못 쓴 문장은?
+= This phone is very cheaper than mine. | This phone is much cheaper than mine. | This phone is a lot cheaper than mine. | This phone is even cheaper than mine.
+! very는 비교급을 강조하지 못해요. much, a lot, even, far, still을 써요.
+??? The weather in Busan is milder than ______ in Seoul.
+= that | it | this | those
+! 부산의 날씨와 서울의 날씨를 비교하므로 the weather를 대신하는 that이 와요. 복수 명사이면 those예요.
+* Seoul is bigger than Busan.을 not as … as를 써서 같은 뜻으로 바꾸고, 두 문장이 왜 같은 뜻인지 쓰세요.
+= Busan is not as big as Seoul. 「서울이 부산보다 크다」는 것은 「부산이 서울만큼 크지 않다」는 것과 같다. 비교하는 두 대상의 자리를 바꾸고, as와 as 사이에는 원급 big을 쓴다.
+~ not as big as/not so big as, 원급, 부산

@@ -1,0 +1,238 @@
+12f92d7102
+# 분사 | 고 | 6
+- 현재분사 :: 동사원형 + -ing. 「~하는, ~하고 있는」이라는 능동, 진행의 뜻. 예: a crying baby
+- 과거분사 :: 「~된, ~한」이라는 수동, 완료의 뜻. 예: a broken window
+- 감정을 나타내는 분사 :: 감정을 일으키면 -ing, 감정을 느끼면 -ed. 예: The game was exciting. I was excited.
+- 분사구문 :: 부사절의 접속사와 주어를 없애고 동사를 분사로 바꾼 것. 예: Walking home, I met Jane.
+- 분사구문의 주어 :: 분사구문의 뜻 속 주어는 주절의 주어와 같아야 한다. 다르면 분사 앞에 따로 밝혀 쓴다.
+? Look at the ______ leaves on the ground.
+= fallen | falls | fell | to fall
+! 이미 떨어진 잎이므로 완료의 뜻인 과거분사 fallen이에요.
+? The movie was so ______ that I fell asleep.
+= boring | bored | bore | boredom
+! 영화가 지루함을 일으키므로 boring이에요.
+? ______ tired, she went to bed early.
+= Feeling | Felt | Feel | To feeling
+! Because she felt tired를 분사구문으로 바꾼 것이에요.
+? ______ from the moon, the earth looks blue.
+= Seen | Seeing | See | To seeing
+! 지구가 보이는 것이므로 수동의 뜻인 과거분사 Seen을 써요.
+? The boy ______ the piano is my cousin.
+= playing | played | plays | is playing
+! 「피아노를 치고 있는 소년」이라 명사를 뒤에서 꾸미는 현재분사예요.
+?? The cars ______ in this factory are sold all over the world.
+= made | making | make | are made
+! 차는 만들어지는 것이므로 과거분사 made가 뒤에서 꾸며요. 문장의 동사는 뒤의 are sold예요.
+?? I was ______ at the news.
+= surprised | surprising | surprise | surprises
+! 내가 놀라움을 느꼈으므로 과거분사예요. 소식 쪽에서 보면 surprising news예요.
+?? She sat on the sofa ______ a book.
+= reading | read | reads | to reading
+! 앉아서 책을 읽는 두 일이 함께 일어나요. 주어가 직접 하는 일이라 현재분사예요.
+?? I heard my name ______.
+= called | calling | to call | calls
+! 이름은 불리는 것이라 목적어와 수동 관계예요. 그래서 과거분사 called를 써요.
+?? ______ by everyone, the singer felt happy.
+= Loved | Loving | Love | To loving
+! 가수가 사랑받는 것이므로 수동의 과거분사로 시작해요. 앞에 Being이 생략된 꼴이에요.
+??? ______ his homework, Tom went out to play.
+= Having finished | Finished | Having finishing | To finishing
+! 숙제를 끝낸 것이 나간 것보다 먼저예요. 주절보다 앞선 일은 「Having + 과거분사」로 나타내요.
+??? 다음 중 분사구문의 주어가 주절의 주어와 맞지 않아 어색한 문장은?
+= Walking in the park, the flowers looked beautiful. | Walking in the park, I saw beautiful flowers. | Seen from above, the park looks small. | Not feeling well, I stayed home.
+! 공원을 걷는 것은 꽃이 아니라 사람이에요. 분사구문의 뜻 속 주어는 주절의 주어와 같아야 해요.
+??? ______ what to say, he kept silent.
+= Not knowing | Knowing not | Not known | Don't knowing
+! 분사구문의 부정은 분사 바로 앞에 not을 둬요. 「무슨 말을 할지 몰라서」라는 뜻이에요.
+??? With his eyes ______, he listened to the music.
+= closed | closing | closes | to close
+! 「with + 명사 + 분사」는 함께 일어나는 상황을 나타내요. 눈은 감기는 것이므로 과거분사예요.
+??? Being sick, he didn't go out.을 접속사를 써서 바르게 바꾼 것은?
+= Because he was sick, he didn't go out. | Because he is sick, he didn't go out. | Although he was sick, he didn't go out. | Because being sick, he didn't go out.
+! 까닭을 나타내는 분사구문이에요. 때가 주절의 didn't와 같으므로 was를 써요.
+* When he saw the police, he ran away.를 분사구문으로 바꾸는 과정을 설명하세요.
+= 접속사 When을 없애고, 부사절의 주어 he가 주절의 주어와 같으므로 뺀다. 동사 saw를 현재분사 Seeing으로 바꾸어 Seeing the police, he ran away.로 쓴다. 뜻을 분명히 하려고 When을 남겨 둘 수도 있다.
+~ 접속사, 주어, Seeing, 현재분사
+# 관계부사와 관계대명사 what | 고 | 11
+- 관계부사 :: 앞의 때, 곳, 까닭, 방법을 꾸미는 절을 이끈다. when, where, why, how. 뒤에는 빠진 것이 없는 온전한 문장이 온다.
+- 관계부사와 전치사 :: 관계부사는 「전치사 + which」로 바꿀 수 있다. 예: the house where I live = the house in which I live
+- the way와 how :: 「~하는 방법」은 the way나 how 가운데 하나만 쓴다. the way how로 쓰지 않는다.
+- 관계대명사 what :: 「~하는 것」. 꾸밀 앞말(선행사)이 필요 없고 the thing that과 같다. 예: What he said is true.
+- 복합관계사 :: whoever(누구든지), whatever(무엇이든지), whenever(언제든지), wherever(어디든지), however(아무리 ~해도)
+? This is the park ______ we first met.
+= where | when | which | what
+! 앞말이 곳(the park)이고 뒤에 빠진 것이 없는 온전한 문장이 와요.
+? I remember the day ______ I started school.
+= when | where | why | which
+! 앞말이 때(the day)예요.
+? ______ surprised us was his quick answer.
+= What | That | It | Where
+! 「우리를 놀라게 한 것」으로 앞말 없이 주어가 되므로 what이에요. that이 이끄는 절은 빠진 것이 없어야 해요.
+? Tell me the reason ______ you were late.
+= why | how | where | which
+! 까닭(the reason)을 꾸미는 관계부사는 why예요.
+? You can eat ______ is on the table.
+= whatever | whoever | however | whenever
+! 「식탁 위에 있는 것은 무엇이든지」이고, is의 주어가 빠져 있어요. 먹는 것이라 사람을 가리키는 whoever는 맞지 않아요.
+?? This is the house ______ my grandfather built.
+= which | where | when | how
+! built의 목적어가 빠져 있으므로 관계대명사가 와요. 곳이 앞에 있다고 늘 where인 것은 아니에요.
+?? 다음 중 the city where I was born과 뜻이 같은 것은?
+= the city in which I was born | the city which I was born | the city at that I was born | the city what I was born in
+! where는 in which로 바꿀 수 있어요. 전치사 뒤에는 that을 쓰지 않아요.
+?? 다음 중 바르지 않은 것은?
+= I like the way how he talks. | I like the way he talks. | I like how he talks. | I like the way in which he talks.
+! the way와 how는 함께 쓰지 않아요.
+?? The most important thing is ______ you do next.
+= what | that | which | where
+! 「네가 다음에 하는 것」이고 do의 목적어가 빠져 있어 what이에요.
+?? ______ you go, I will follow you.
+= Wherever | Whatever | Whoever | What
+! 「네가 어디를 가든지」예요. go 뒤에 빠진 목적어가 없어요.
+??? 다음 중 빈칸에 what이 들어갈 수 없는 것은?
+= This is the bag ______ I bought. | Show me ______ you bought. | ______ I bought was a bag. | I like ______ you bought.
+! 앞말 the bag이 있으므로 which나 that을 써야 해요. what은 앞말을 이미 품고 있어요.
+??? ______ hard it is, I will not give up.
+= However | Whatever | Whenever | Whoever
+! 「아무리 어려워도」는 however + 형용사 + 주어 + 동사예요.
+??? 다음 두 문장을 바르게 이은 것은?
+| Sunday is the day. I am free on that day.
+= Sunday is the day when I am free. | Sunday is the day which I am free. | Sunday is the day where I am free. | Sunday is the day when I am free on.
+! on that day가 when으로 바뀌었으므로 뒤에 on을 남기지 않아요.
+??? What you believe와 the fact that you believe it에서 what과 that의 다른 점은?
+= what 뒤에는 목적어가 빠져 있고 that 뒤는 온전한 문장이다 | what 뒤는 온전한 문장이고 that 뒤에는 목적어가 빠져 있다 | what과 that 모두 앞에 꾸밀 명사가 꼭 있어야 한다 | what은 사람을, that은 사물을 가리킬 때만 쓴다
+! what you believe는 believe의 목적어가 빠졌고, that you believe it은 it이 있어 온전해요. that은 fact의 내용을 풀어 주어요.
+??? ______ comes first will get the ticket.
+= Whoever | Whomever | Whatever | However
+! 「먼저 오는 사람은 누구든지」이고 comes의 주어 자리라 whoever예요.
+* the place which I visited와 the place where I stayed에서 which와 where를 다르게 쓴 까닭을 설명하세요.
+= visited는 목적어가 필요한 동사인데 뒤에 목적어가 빠져 있으므로 관계대명사 which를 쓴다. stayed는 목적어가 필요 없어 I stayed가 온전한 문장이므로 장소를 꾸미는 관계부사 where를 쓴다.
+~ 목적어, 관계대명사, 온전한/완전한, 관계부사
+# 가정법 | 고 | 7
+- 가정법 과거 :: 지금의 사실과 다른 일을 상상한다. If + 주어 + 과거형, 주어 + would/could/might + 동사원형
+- 가정법 과거완료 :: 과거의 사실과 다른 일을 상상한다. If + 주어 + had + 과거분사, 주어 + would/could/might have + 과거분사
+- 가정법의 were :: 가정법 과거에서 be동사는 주어와 관계없이 보통 were를 쓴다. 예: If I were you
+- I wish 가정법 :: 이루기 어려운 바람. 지금의 일은 I wish + 과거형, 과거의 일은 I wish + had + 과거분사
+- 조건문과 가정법 :: 실제로 일어날 수 있는 일은 조건문(If it rains, I will stay home.), 사실과 다른 상상은 가정법을 쓴다.
+? If I ______ a bird, I could fly to you.
+= were | am | will be | have been
+! 지금의 사실과 다른 상상이므로 가정법 과거예요.
+? If she had left earlier, she ______ the train.
+= would have caught | would catch | will have caught | caught
+! 과거 사실과 다른 일이므로 would have + 과거분사예요.
+? I wish I ______ taller.
+= were | am | be | will be
+! 지금 이루기 어려운 바람이므로 과거형을 써요.
+? If it ______ tomorrow, we will cancel the picnic.
+= rains | will rain | rained | had rained
+! 일어날 수 있는 일의 조건문이고, 조건의 if절에서는 미래의 일도 현재시제로 써요.
+? 「If I had money, I would buy it.」의 실제 뜻은?
+= 돈이 없어서 사지 못한다. | 돈이 있어서 살 것이다. | 돈이 있었는데 사지 않았다. | 돈이 없었는데 샀다.
+! 가정법 과거는 지금의 사실과 반대되는 상상이에요.
+?? If I ______ enough time, I would travel more.
+= had | have | will have | have had
+! 지금 시간이 없다는 사실과 반대로 상상하는 가정법 과거라 if절에 과거형을 써요.
+?? If he had known the truth, he ______ us then.
+= would have told | would tell | will tell | tells
+! 과거의 사실과 다른 상상이므로 주절은 would have + 과거분사예요. then이 과거의 때를 가리켜요.
+?? I wish I ______ harder last year.
+= had studied | studied | study | would study
+! last year의 일을 아쉬워하므로 I wish 뒤에 과거완료를 써요.
+?? What would you do if you ______ the lottery?
+= won | will win | win | have won
+! would가 있는 가정법 과거의 물음이에요. if절에는 과거형을 써요.
+?? 「If she were here, she would help us.」의 실제 뜻은?
+= 여기 없어서 우리를 돕지 못한다. | 여기 있어서 우리를 도울 것이다. | 여기 있었는데 우리를 돕지 않았다. | 여기 없었는데도 우리를 도왔다.
+! 가정법 과거는 지금의 사실과 반대예요. As she is not here, she doesn't help us.와 같아요.
+??? In fact he knows nothing, but he talks as if he ______ everything.
+= knew | known | has known | will know
+! 「마치 ~인 것처럼」의 as if 뒤에서 지금의 사실과 다른 일은 과거형으로 나타내요.
+??? ______ I known earlier, I would have come.
+= Had | If | Have | Did
+! If I had known에서 if를 빼면 had가 주어 앞으로 나와요.
+??? Without your help, I ______ the exam last year.
+= would have failed | will fail | will have failed | am failing
+! Without은 「~이 없었다면」이라는 가정이에요. 작년의 일이라 would have + 과거분사예요.
+??? If I had eaten breakfast this morning, I ______ hungry now.
+= wouldn't be | wouldn't have been | won't be | am not
+! if절은 과거, 주절은 지금(now)의 일이라 시제가 섞인 가정법이에요. 주절은 would + 동사원형으로 써요.
+??? I'm sorry I didn't call you.와 같은 뜻의 문장은?
+= I wish I had called you. | I wish I called you. | I wish I would call you. | I wish I have called you.
+! 전화하지 않은 것은 과거의 일이므로 I wish + had + 과거분사로 아쉬움을 나타내요.
+* If I know his number, I will call him.과 If I knew his number, I would call him.의 차이를 설명하세요.
+= 앞 문장은 조건문으로, 번호를 알 가능성이 있고 알게 되면 실제로 전화하겠다는 뜻이다. 뒤 문장은 가정법 과거로, 지금 번호를 모른다는 사실과 반대로 상상한 것이라 실제로는 번호를 몰라 전화하지 못한다는 뜻이다.
+~ 조건문/가능성, 가정법, 모른/몰라, 반대
+# 글의 흐름과 요지 | 고 | 12
+- 주제문 :: 글쓴이가 가장 하고 싶은 말을 담은 문장. 처음이나 끝, however 같은 말 바로 뒤에 자주 온다.
+- 반대로 이어 주는 말 :: however, but, on the other hand, in contrast. 뒤의 내용에 무게가 실릴 때가 많다.
+- 결과와 예시 :: therefore, as a result(그 결과), for example, for instance(예를 들어)
+- 덧붙이고 바꾸어 말하기 :: moreover, in addition(게다가), in other words(다시 말해)
+- 가리키는 말 :: this, it, they, such가 앞의 무엇을 가리키는지 찾으면 문장의 차례를 알 수 있다.
+? 다음 빈칸에 알맞은 것은?
+| Many people think bats are dangerous. ______, most bats are harmless and even helpful.
+= However | Therefore | For example | In addition
+! 앞은 흔한 생각, 뒤는 그와 반대되는 사실이에요.
+? 다음 빈칸에 알맞은 것은? 「예를 들어」
+| Some animals sleep all winter. ______, bears and some frogs rest until spring.
+= For example | However | As a result | In contrast
+! 겨울잠을 자는 동물의 보기를 들었어요.
+? In other words와 뜻이 가장 가까운 것은?
+= 다시 말해 | 그럼에도 불구하고 | 그 결과 | 무엇보다 먼저
+! 앞의 말을 쉽게 바꾸어 말할 때 써요.
+? 다음 글에서 It이 가리키는 것은?
+| I have an old camera. It was my grandfather's.
+= an old camera | my grandfather | I | an old house
+! 앞 문장의 단수 사물인 an old camera예요.
+? as a result가 이어 주는 두 내용의 관계는?
+= 원인과 결과 | 주장과 반대 | 전체와 보기 | 묻고 답하기
+! 앞이 원인, 뒤가 결과예요.
+?? 다음 글의 요지로 가장 알맞은 것은?
+| Many students study late into the night before a test. But sleep helps the brain keep what it has learned. If you want to remember more, close your books and go to bed.
+= 잘 기억하려면 잠을 자야 한다. | 시험 전날에는 밤새 공부해야 한다. | 책은 자기 전에 읽는 것이 좋다. | 시험은 아침에 보는 것이 좋다.
+! But 뒤에 글쓴이의 생각이 나오고, 마지막 문장이 잠을 자라고 권해요.
+?? 다음 빈칸에 알맞은 것은?
+| The town closed the road to cars. ______, more people walked and the shops became busier.
+= As a result | However | For example | In other words
+! 차를 막은 일(원인) 때문에 생긴 결과예요.
+?? 다음 글의 마지막 문장에서 맨 앞의 They가 가리키는 것은?
+| Bees visit flowers to collect food. The flowers need the bees, too. They cannot move, so they depend on bees to carry their pollen.
+= the flowers | the bees | people | other insects
+! 움직일 수 없고 벌에게 꽃가루를 맡기는 것은 꽃이에요. 가까운 명사가 늘 답은 아니니 뜻을 확인해요.
+?? 다음 글의 흐름과 관계없는 문장은?
+| ① Walking is an easy way to stay healthy. ② It makes your heart strong. ③ Some shoes are made in Italy. ④ It also helps you feel less stressed.
+= ③ | ① | ② | ④
+! 걷기가 건강에 좋다는 글인데 신발을 만든 나라를 말한 ③은 관계가 없어요.
+?? 다음 글을 쓴 목적은?
+| Dear Ms. Lee, I left my blue umbrella in the music room yesterday. If you find it, could you please keep it for me? Thank you. Jisu
+= 잃어버린 우산을 맡아 달라고 부탁하려고 | 음악실을 써도 되는지 허락을 구하려고 | 우산을 빌려준 것에 감사하려고 | 음악 수업에 늦은 까닭을 알리려고
+! could you please keep it for me?가 부탁하는 말이에요.
+??? 주어진 문장 다음에 이어질 글의 차례로 알맞은 것은?
+| A man found a small bird with a broken wing.
+| (A) After two weeks, it could fly again.
+| (B) He took it home and gave it food and water.
+| (C) He opened the window, and the bird flew away.
+= (B)-(A)-(C) | (A)-(B)-(C) | (B)-(C)-(A) | (C)-(A)-(B)
+! 데려와 돌보고(B), 두 주 뒤 날 수 있게 되자(A), 창문을 열어 주었어요(C).
+??? 다음 글의 빈칸에 가장 알맞은 것은?
+| When we choose from three kinds of jam, we decide quickly. When there are thirty kinds, we often leave without buying any. Having more choices can make it ______ to choose.
+= harder | cheaper | faster | safer
+! 서른 가지나 되면 고르지 못하고 떠난다고 했으니 고르기가 「더 어려워진다」예요.
+??? 다음 문장이 들어가기에 가장 알맞은 곳은? 「But that is only half of the story.」
+| ( ① ) Failure hurts. ( ② ) It makes us sad and tired. ( ③ ) Failure also teaches us what to change next time. ( ④ )
+= ③ | ① | ② | ④
+! 앞에는 실패의 나쁜 점, 뒤에는 배우는 점이 나와요. 내용이 바뀌는 ③에 But이 들어가요.
+??? 다음 표의 내용과 맞지 않는 문장은?
+| How students come to school | Class A | Class B
+| On foot | 12 | 8
+| By bus | 6 | 14
+| By bike | 4 | 4
+= More students walk in Class B than in Class A. | The same number of students ride a bike in both classes. | In Class B, the bus is the most common way. | Twelve students in Class A come on foot.
+! 걸어오는 학생은 A반 12명, B반 8명이라 A반이 더 많아요.
+??? 다음 글의 제목으로 가장 알맞은 것은?
+| People once threw away orange peels. Now some companies use them to make cleaning products and even cloth. What we call waste may be a useful material that we have not understood yet.
+= Waste Can Be a Resource | How to Grow Oranges | The History of Clothing | Why Oranges Are Healthy
+! 마지막 문장이 요지예요. 버리던 것도 쓸모 있는 재료가 될 수 있다는 글이에요.
+* 다음 글의 요지를 우리말 한 문장으로 쓰고, 그렇게 본 까닭을 이어 주는 말을 들어 설명하세요.
+| Many people believe that talent decides everything. However, studies of great musicians show that they practiced for thousands of hours. Practice matters more than we think.
+= 요지는 「재능만이 아니라 연습이 생각보다 중요하다」이다. 첫 문장은 사람들의 흔한 생각이고, However 뒤에서 그와 반대되는 글쓴이의 생각이 나오며 마지막 문장이 그것을 다시 말하기 때문이다.
+~ 연습, However, 반대

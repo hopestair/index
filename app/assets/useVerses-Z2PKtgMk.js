@@ -1,1 +1,0 @@
-import{d as e,g as t,p as n}from"./vendor-C1w6BRiQ.js";import{c as r,r as i}from"./engine-B9yh6JmV.js";e();function a(e){let a=[...new Set(e.filter(e=>!!e))].sort(),o=a.join(`,`),s=a.every(r),[,c]=t(0);return n(()=>{if(s||!o)return;let e=!0;return Promise.all(o.split(`,`).map(e=>i(e))).then(()=>e&&c(e=>e+1),()=>void 0),()=>{e=!1}},[o,s]),s}export{a as t};

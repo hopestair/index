@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <script>(function(){var F={"id":["assets/common-BLHIDOoQ.js","assets/modules-BXYPbxze.js","assets/profile-D7Kvs74C.js","assets/saju-BVsujONd.js"],"ko":["assets/common-CHs4UQb9.js","assets/modules-CJaSkUc-.js","assets/profile-DwuVtBk1.js","assets/saju-CIsdcOiW.js"],"zh-Hant":["assets/common-CYr5aNht.js","assets/modules-CJUJxlcO.js","assets/profile-D2u829St.js","assets/saju-BKmDv2c1.js"],"vi":["assets/common-DPGVpU0i.js","assets/modules-DmQptLrX.js","assets/profile-BnEuFLY0.js","assets/saju-D1ZXwMKZ.js"],"ja":["assets/common-Det7WZlE.js","assets/modules-DmPXIZXQ.js","assets/profile-DHghkn0B.js","assets/saju-DuJ26voi.js"],"es":["assets/common-DpusgA7V.js","assets/modules-BEOem0jx.js","assets/profile-BAvwdB3p.js","assets/saju-BGF_tPsc.js"],"en":["assets/common-_bT5ruuc.js","assets/modules-lArwPZKi.js","assets/profile-CO5ZNF5y.js","assets/saju-Ca8bOs_4.js"],"zh-Hans":["assets/common-xvKFMvo9.js","assets/modules-BRU19sHo.js","assets/profile-BDvKR-Ni.js","assets/saju-I9EwpqM6.js"]},l;try{l=JSON.parse(localStorage.getItem('dd:settings')||'{}').locale}catch(e){}
-if(!F[l]){l='en';var L=navigator.languages||[navigator.language||''];for(var i=0;i<L.length;i++){var x=(L[i]||'').toLowerCase(),p=['ko','ja','es','zh','en'].filter(function(k){return x.indexOf(k)===0})[0];if(p){l=p==='zh'?'zh-Hans':p;break}}}
-(F[l]||[]).forEach(function(f){var k=document.createElement('link');k.rel='modulepreload';k.href=f;document.head.appendChild(k)})})();</script>
+if(!F[l]){l='en';var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<L.length;i++){var x=(L[i]||'').toLowerCase(),p=['ko','ja','es','zh','vi','id','in','en'].filter(function(k){return k==='in'?x==='in'||x.indexOf('in-')===0:x.indexOf(k)===0})[0];if(p){l=p==='zh'?(/hant|-tw|-hk|-mo/.test(x)?'zh-Hant':'zh-Hans'):p==='in'?'id':p;break}}}
+(F[l]||[]).forEach(function(f){var k=document.createElement('link');k.rel='modulepreload';k.href=f;document.head.appendChild(k)});
+setTimeout(function(){try{Intl.DateTimeFormat().resolvedOptions();new Intl.DateTimeFormat(l,{year:'numeric',month:'long',day:'numeric',weekday:'short',timeZone:'UTC'}).format(0)}catch(e){}},0)})();</script>
     <!-- 바깥 연결 막기(v0.55.8): 앱은 자기 사이트에만 연결한다. 손금·관상 인식 도구(MediaPipe)가 끌 수 없게 보내는 사용 기록(odml.pa.googleapis.com)도 여기서 막힌다(처리방침 '기기 밖으로 나가는 것', tests/privacy.network.test.ts) -->
     <meta http-equiv="Content-Security-Policy" content="connect-src 'self' data: blob:" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -33,37 +34,9 @@ if(!F[l]){l='en';var L=navigator.languages||[navigator.language||''];for(var i=0
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="ko_KR" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="./assets/index-DuqQ2JX1.js"></script>
+    <script type="module" crossorigin src="./assets/index-DH56KIeX.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BWaJ3C7D.js">
-    <link rel="modulepreload" crossorigin href="./assets/compat-VRQ8PZZc.js">
-    <link rel="modulepreload" crossorigin href="./assets/useTranslation-0yP2Nv1p.js">
-    <link rel="modulepreload" crossorigin href="./assets/ganzhi-rSxWLhao.js">
-    <link rel="modulepreload" crossorigin href="./assets/preload-helper-CRzLMJPS.js">
-    <link rel="modulepreload" crossorigin href="./assets/calendar-DSFzGzMZ.js">
-    <link rel="modulepreload" crossorigin href="./assets/date-CEwhdIAJ.js">
-    <link rel="modulepreload" crossorigin href="./assets/router-B0TVV_MX.js">
-    <link rel="modulepreload" crossorigin href="./assets/storage-aXigkZLe.js">
-    <link rel="modulepreload" crossorigin href="./assets/types-cr6uqyup.js">
-    <link rel="modulepreload" crossorigin href="./assets/content-BqfYcWx8.js">
-    <link rel="modulepreload" crossorigin href="./assets/i18n-BkegXjCy.js">
-    <link rel="modulepreload" crossorigin href="./assets/visits-DNF2KrCJ.js">
-    <link rel="modulepreload" crossorigin href="./assets/features-BQOJGtxT.js">
-    <link rel="modulepreload" crossorigin href="./assets/sky-CssHUhBc.js">
-    <link rel="modulepreload" crossorigin href="./assets/lazy-qFkDisFu.js">
-    <link rel="modulepreload" crossorigin href="./assets/ui-CXFP_5r_.js">
-    <link rel="modulepreload" crossorigin href="./assets/seed-DREr7mxu.js">
-    <link rel="modulepreload" crossorigin href="./assets/engine-BQSSh8cY.js">
-    <link rel="modulepreload" crossorigin href="./assets/useAstro-DWwY_nck.js">
-    <link rel="modulepreload" crossorigin href="./assets/sajuTerms-CFwBjJf-.js">
-    <link rel="modulepreload" crossorigin href="./assets/engine-B3FLGSQT.js">
-    <link rel="modulepreload" crossorigin href="./assets/useChart-v7OnJ6SL.js">
-    <link rel="modulepreload" crossorigin href="./assets/daily-IiD6a6e7.js">
-    <link rel="modulepreload" crossorigin href="./assets/useDay-B-yXmAvy.js">
-    <link rel="modulepreload" crossorigin href="./assets/tab-DM2Vox_z.js">
-    <link rel="modulepreload" crossorigin href="./assets/modules-DjjX2UZV.js">
-    <link rel="modulepreload" crossorigin href="./assets/context-B3GzT_vA.js">
-    <link rel="modulepreload" crossorigin href="./assets/variants-CqGBiVNp.js">
-    <link rel="modulepreload" crossorigin href="./assets/week-Dpva7NYf.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-C1w6BRiQ.js">
     <link rel="stylesheet" crossorigin href="./assets/index-DRrOUswU.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>

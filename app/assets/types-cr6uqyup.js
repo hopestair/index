@@ -1,1 +1,0 @@
-var e=[`ko`,`en`,`es`,`zh-Hans`,`ja`,`zh-Hant`,`vi`,`id`],t=[`work`,`money`,`relation`,`love`,`health`],n=e=>e<55?`low`:e>=85?`high`:`mid`;export{e as n,n as r,t};

@@ -55,6 +55,9 @@ a{color:var(--accent-ink);text-underline-offset:.2em}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.5rem}
 
 /* ---------- language ---------- */
+.season{max-width:var(--maxw);margin:.9rem auto 0;padding:.7rem 1.5rem;border-block:1px solid var(--line);background:var(--surface)}
+.season[hidden]{display:none}
+.season a{display:inline-block;padding:.3rem 0;margin-right:.7rem}
 .langs{max-width:var(--maxw);margin:0 auto;padding:.9rem 1.5rem 0;display:flex;flex-wrap:wrap;gap:.25rem .9rem;
   justify-content:flex-end;font-size:.92rem}
 .langs a{color:var(--ink-soft);text-decoration:none;padding:.15rem 0}
@@ -174,6 +177,8 @@ footer{padding:3.25rem 0 4.5rem}
   <a href="vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
   <a href="id/" hreflang="id" lang="id">Bahasa Indonesia</a>
 </nav>
+<p class="season" id="season" data-days="2027-02-07,2028-01-27,2029-02-13,2030-02-03,2031-01-23,2032-02-11" hidden><b>설날, 가족과 함께 봐요</b> <a href="app/#/seollal">새해 운세와 덕담 카드 보기</a> <a href="tojeong/">토정비결 표로 찾기</a></p>
+<script>(function(){var e=document.getElementById('season'),n=new Date(),t=Date.UTC(n.getFullYear(),n.getMonth(),n.getDate());e.hidden=!e.dataset.days.split(',').some(function(d){var l=(Date.parse(d)-t)/864e5;return l<=14&&l>=-1})})()</script>
 
 <header class="hero">
   <div class="wrap">

@@ -1,1 +1,0 @@
-import{Kr as e,Yn as t,jr as n}from"./index-DH56KIeX.js";var r={id:`saju`,content:e(`saju`)},i=new Map(t.map(e=>[e.id,e.status])),a=(e,t=n.draftContent)=>i.get(e)===`confirmed`||t&&i.has(e);function o(e,t){return!e||!t||!a(t)?null:e(`saju`,t)}export{o as n,r as t};
